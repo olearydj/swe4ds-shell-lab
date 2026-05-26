@@ -1,0 +1,7 @@
+station_id,trip_starts,trip_ends,total_activity
+ST-001,2,2,4
+ST-002,2,2,4
+ST-003,1,1,2
+ST-004,2,2,4
+ST-005,1,1,2
+

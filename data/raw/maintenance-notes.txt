@@ -1,0 +1,5 @@
+2026-05-18 ST-004 dock 12 reported sticky latch
+2026-05-19 ST-003 screen cleaned after rain
+2026-05-20 ST-001 two bikes removed for brake inspection
+TODO confirm whether ST-005 needs a larger evening rebalancing window
+

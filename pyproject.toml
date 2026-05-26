@@ -1,0 +1,8 @@
+[project]
+name = "swe4ds-shell-lab"
+version = "0.1.0"
+description = "Small project for INSY 7970 shell inspection practice"
+requires-python = ">=3.11"
+
+[tool.pytest.ini_options]
+pythonpath = ["."]

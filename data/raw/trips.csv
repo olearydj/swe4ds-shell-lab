@@ -1,0 +1,10 @@
+trip_id,start_station,end_station,duration_min,member_type,started_at
+T-1001,ST-001,ST-002,7,student,2026-05-18 08:14
+T-1002,ST-002,ST-004,18,staff,2026-05-18 09:05
+T-1003,ST-004,ST-001,21,visitor,2026-05-18 11:42
+T-1004,ST-003,ST-002,12,student,2026-05-19 14:18
+T-1005,ST-005,ST-004,16,staff,2026-05-19 17:31
+T-1006,ST-001,ST-003,11,student,2026-05-20 10:02
+T-1007,ST-002,ST-001,6,student,2026-05-20 10:23
+T-1008,ST-004,ST-005,19,visitor,2026-05-20 15:47
+
