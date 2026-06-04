@@ -1,5 +1,7 @@
 # SWE4DS Shell Lab
 
+EDITED ON GITHUB
+
 Small Python project for exploring bike-share station activity from sample CSV files.
 
 The project cleans trip records, summarizes station activity, and keeps a short draft report with operating notes.
